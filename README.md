@@ -1,5 +1,5 @@
 # Nutrition-Tracker
-Small app the enter foods and track daily intake
+Small app to enter foods and track daily intake
 
 ## TO-DO
 Actually make the app function:
