@@ -13,4 +13,4 @@ Actually make the app function:
 - Move the ingredients off the homepage
 - Make the title look better
 - Color schemes
-- Floating cards are for AI right?
+
